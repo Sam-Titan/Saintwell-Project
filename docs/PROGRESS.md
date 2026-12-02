@@ -4,7 +4,7 @@ Claude Code: add a new entry at the TOP at the end of every session. Keep it sho
 
 ## Current state
 
-- Phase: **4R — Redesign** built, waiting for Sam's review and approval (see `git log origin/main..main`)
+- Phase: **4R — Redesign** approved by Sam and done. Next: **Phase 5 — Content**
 - Branch: `main` (only branch)
 - Blockers: none
 
@@ -23,10 +23,10 @@ Claude Code: add a new entry at the TOP at the end of every session. Keep it sho
 - Static sections show sprite frame 00 as a still gummy with alt text (hidden if missing).
 - Tests: vitest 85, Playwright 25 pass; `just check` clean.
 - Screenshots: `.playwright-mcp/phase4r-r2-{d,m}-{hero,open,4a,4b}.png` (the 4a / 4b hero gummy is the 3D mesh until the sprites exist).
-- Posters re-rendered with `just poster`; **not committed** (`public/images/poster-*.webp` modified in the working tree), please look.
+- Posters re-rendered with `just poster` and committed (`46871ca`).
 
 **Not done / for Sam**
-- Done: hand-off 3D vs sprite matches within ~5% in size/position, similar pose (material differs, covered by the 0.9 to 1 crossfade). Cross-dissolve: faint doubled edge only at 4x zoom, none at real size; dissolve weight now smoothstep(0.3,0.7) so frames stay sharp most of the time. 24 frames kept (36-frame re-render not needed). Posters re-rendered, **uncommitted** until Sam has seen them. Not measurable here (no GPU): fps, frosted jar.
+- Done: hand-off 3D vs sprite matches within ~5% in size/position, similar pose (material differs, covered by the 0.9 to 1 crossfade). Cross-dissolve: faint doubled edge only at 4x zoom, none at real size; dissolve weight now smoothstep(0.3,0.7) so frames stay sharp most of the time. 24 frames kept (36-frame re-render not needed). Posters re-rendered and committed. Not measurable here (no GPU): fps, frosted jar.
 - No GPU here: real fps and the true frosted-jar look not measured.
 - On phones the pink cap sits partly behind the right-hand text blocks (blurred); desktop is clear (tested).
 

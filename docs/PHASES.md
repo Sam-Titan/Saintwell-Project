@@ -6,7 +6,7 @@ Rules:
 - A phase is done when every box is ticked AND Sam approves. Then Sam pushes main.
 - Each phase ends with: `just check` ✅, `just test` ✅, PROGRESS.md updated.
 
-Current phase: **Phase 4R — Redesign**
+Current phase: **Phase 5 — Content**
 
 ---
 
@@ -90,7 +90,7 @@ Goal: night → morning story works end to end.
 - [x] Canvas stops when the stage is off screen
 - [x] e2e: text at the right p, static modes, no external requests
 - [x] Screenshots desktop + mobile stagger; report if 900vh is too long on mobile
-- [ ] Sam approves
+- [x] Sam approves
 
 ## Phase 4R — Redesign (D-79 to D-88)
 
@@ -110,7 +110,7 @@ Goal: storyboard look (`docs/design/storyboard/`), desktop 1440x900 and mobile.
 - [x] Static sections for reduced motion and tier none
 - [x] Tests (unit + e2e), `just check`, `just test`, `just lighthouse`
 - [x] Screenshots every scene, desktop + mobile (`.playwright-mcp/phase4r-*`)
-- [ ] Sam approves
+- [x] Sam approves
 
 ## Phase 4R fixes — Sam's GPU review (D-92 to D-102)
 
@@ -122,14 +122,14 @@ Goal: storyboard look (`docs/design/storyboard/`), desktop 1440x900 and mobile.
 - [x] Gummy look: matte, sugar-dusted (hero + crowd)
 - [x] Effects precompiled at idle, always mounted, passes off outside 4a/4b
 - [x] ContactShadows fixed, dpr 1.5, r3f-perf lazy dev only, `?fps=1`, `just preview`
-- [ ] Posters (`just poster`): rendered, **waiting for Sam's look before they are committed**; preloaded (both sizes, in `index.html`)
+- [x] Posters (`just poster`): rendered and committed; preloaded (both sizes, in `index.html`)
 - [x] Poster hero, lazy 3D cross-fade, loader removed
 - [x] Critically damped progress smoothing
 - [x] Hero label on one line
 - [x] Lighthouse temp dirs fixed + ignored
 - [x] Tests, `just check`, `just test`, `just lighthouse`
 - [x] Screenshots hero, 4a, 4b, desktop + mobile
-- [ ] Sam approves
+- [x] Sam approves
 
 ## Phase 4R fixes, round 2 (D-106 to D-114)
 
@@ -146,7 +146,7 @@ Goal: storyboard look (`docs/design/storyboard/`), desktop 1440x900 and mobile.
 - [x] Posters re-rendered (`just poster`): **not committed, waiting for Sam's look**
 - [x] Tests, `just check`, `just test`, screenshots (hero, open, 4a, 4b; desktop + mobile)
 - [x] Hand-off check with the real sprites
-- [ ] Sam approves
+- [x] Sam approves
 
 ## Phase 5 — Content
 
